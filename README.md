@@ -95,16 +95,25 @@ http://127.0.0.1:5000
 
 ---
 
+
+
+```markdown
 ## 📸 Screenshots
 
-```
+### 🔐 Login Page
 ![Login](screenshots/login.png)
-![Homepage](screenshots/homepage.png)
-![Add Task](screenshots/add_task.png)
-![Edit Task](screenshots/edit_task.png)
-![Search Mode](screenshots/search_task.png)
 
-```
+### 🏠 Homepage
+![Homepage](screenshots/homepage.png)
+
+### ➕ Add Task
+![Add Task](screenshots/add_task.png)
+
+### ✏ Edit Task (Modal)
+![Edit Task](screenshots/edit_task.png)
+
+### 🔍 Search Mode
+![Search Mode](screenshots/search_task.png)
 
 ---
 
