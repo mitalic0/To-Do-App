@@ -98,9 +98,12 @@ http://127.0.0.1:5000
 ## 📸 Screenshots
 
 ```
-![Dashboard](screenshots/dashboard.png)
-![Edit Modal](screenshots/edit_modal.png)
-![Dark Mode](screenshots/dark_mode.png)
+![Login](screenshots/login.png)
+![Homepage](screenshots/homepage.png)
+![Add Task](screenshots/add_task.png)
+![Edit Task](screenshots/edit_task.png)
+![Search Mode](screenshots/search_task.png)
+
 ```
 
 ---
